@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="210" viewBox="0 0 380 210">
+  <rect width="380" height="210" rx="12" fill="#1e293b"/>
+  <ellipse cx="190" cy="65" rx="90" ry="22" fill="#38bdf8"/>
+  <rect x="100" y="65" width="180" height="85" fill="#0284c7"/>
+  <ellipse cx="190" cy="150" rx="90" ry="22" fill="#0369a1"/>
+  <text x="190" y="114" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-size="22" font-weight="bold">SQL DB</text>
+</svg>

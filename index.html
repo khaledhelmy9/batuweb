@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="الموقع الشخصي ومعرض الأعمال لخالد حلمي فتحي محمد، طالب تكنولوجيا المعلومات والاتصالات بجامعة برج العرب التكنولوجية.">
+  <title>خالد حلمي | الرئيسية</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">خالد حلمي</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة" aria-expanded="false">&#9776;</button>
+      <nav class="main-nav" id="mainNav">
+        <ul>
+          <li><a href="index.html" class="active">الرئيسية</a></li>
+          <li><a href="about.html">عني</a></li>
+          <li><a href="projects.html">المشاريع</a></li>
+          <li><a href="project-detail.html">تفاصيل المشروع</a></li>
+          <li><a href="contact.html">تواصل معي</a></li>
+        </ul>
+      </nav>
+      <button class="theme-toggle" id="themeToggle" aria-label="تبديل الوضع الليلي">الوضع الليلي</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <h1>خالد حلمي فتحي محمد</h1>
+          <p class="subtitle">طالب في قسم تكنولوجيا المعلومات والاتصالات - جامعة برج العرب التكنولوجية (ID: 2621513 | G3 C4)</p>
+          <p>أهتم بتطوير الويب، البرمجة بلغة C++، قواعد البيانات، وأنظمة التشغيل، وأعمل على بناء مشاريع عملية بسيطة وواضحة تخدم الجانب الأكاديمي والتقني.</p>
+          <div class="hero-actions">
+            <a href="projects.html" class="btn btn-primary">تصفح مشاريعي</a>
+            <a href="contact.html" class="btn btn-secondary">تواصل معي</a>
+          </div>
+        </div>
+        <div class="hero-card">
+          <img src="images/profile-card.svg" alt="بطاقة تعريفية لتخصص تكنولوجيا المعلومات والبرمجة" width="420" height="300">
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title">مجالات التركيز الأساسية</h2>
+        <div class="cards-grid">
+          <article class="card">
+            <h3>تطوير الواجهات الأمامية</h3>
+            <p>تصميم وتنفيذ صفحات ويب متجاوبة باستخدام HTML و CSS (Flexbox و Grid) و JavaScript بدون أطر عمل معقدة.</p>
+          </article>
+          <article class="card">
+            <h3>البرمجة بـ C++</h3>
+            <p>بناء برامج تطبيقية لفهم أساسيات البرمجة، هياكل البيانات البسيطة، المنطق البرمجي، وتتبّع الكود.</p>
+          </article>
+          <article class="card">
+            <h3>قواعد البيانات و Linux</h3>
+            <p>تصميم جداول SQL، تنفيذ الاستعلامات، والتعامل مع أساسيات أنظمة التشغيل وأوامر الطرفية في Linux.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">أبرز المشاريع</h2>
+        <div class="cards-grid">
+          <article class="card">
+            <img src="images/project-web.svg" alt="معاينة مشروع موقع معرض الأعمال الشخصي" width="380" height="210">
+            <h3>معرض الأعمال الشخصي</h3>
+            <p>موقع متعدد الصفحات متجاوب مع الوضع الليلي وفلترة المشاريع والتحقق من نموذج التواصل.</p>
+            <a href="project-detail.html?id=portfolio" class="text-link">عرض التفاصيل</a>
+          </article>
+          <article class="card">
+            <img src="images/project-db.svg" alt="معاينة مشروع قاعدة بيانات المرضى باستخدام SQL" width="380" height="210">
+            <h3>قاعدة بيانات المرضى (SQL)</h3>
+            <p>إنشاء جدول بيانات المرضى، إدخال السجلات، واستخراج الأعمدة المطلوبة باستخدام استعلامات SQL.</p>
+            <a href="project-detail.html?id=database" class="text-link">عرض التفاصيل</a>
+          </article>
+          <article class="card">
+            <img src="images/project-cpp.svg" alt="معاينة مشروع أدوات دراسية بلغة C++" width="380" height="210">
+            <h3>برامج أساسيات C++</h3>
+            <p>مجموعة تمارين وبرامج صغيرة لتنظيم البيانات وحساب النتائج وتطبيق الحلقات والشروط.</p>
+            <a href="project-detail.html?id=cpp" class="text-link">عرض التفاصيل</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>&copy; 2026 خالد حلمي فتحي محمد - جامعة برج العرب التكنولوجية</p>
+      <div class="footer-links">
+        <a href="index.html">الرئيسية</a>
+        <a href="about.html">عني</a>
+        <a href="projects.html">المشاريع</a>
+        <a href="contact.html">تواصل معي</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

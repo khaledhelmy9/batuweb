@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="قائمة مشاريع خالد حلمي في تطوير الويب والبرمجة بـ C++ وقواعد البيانات مع خاصية التصفية.">
+  <title>خالد حلمي | المشاريع</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">خالد حلمي</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة" aria-expanded="false">&#9776;</button>
+      <nav class="main-nav" id="mainNav">
+        <ul>
+          <li><a href="index.html">الرئيسية</a></li>
+          <li><a href="about.html">عني</a></li>
+          <li><a href="projects.html" class="active">المشاريع</a></li>
+          <li><a href="project-detail.html">تفاصيل المشروع</a></li>
+          <li><a href="contact.html">تواصل معي</a></li>
+        </ul>
+      </nav>
+      <button class="theme-toggle" id="themeToggle" aria-label="تبديل الوضع الليلي">الوضع الليلي</button>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <h1 class="page-title">المشاريع والأعمال</h1>
+      <p class="page-intro">يمكنك تصفية المشاريع حسب المجال باستخدام الأزرار التالية:</p>
+
+      <div class="filter-buttons" role="group" aria-label="تصفية المشاريع">
+        <button class="filter-btn active" data-filter="all">الكل</button>
+        <button class="filter-btn" data-filter="web">Web</button>
+        <button class="filter-btn" data-filter="database">Database</button>
+        <button class="filter-btn" data-filter="cpp">C++</button>
+      </div>
+
+      <div class="cards-grid" id="projectsGrid">
+        <article class="card project-item" data-category="web">
+          <img src="images/project-web.svg" alt="معاينة مشروع معرض الأعمال الشخصي" width="380" height="210">
+          <span class="tag">Web</span>
+          <h3>معرض الأعمال الشخصي</h3>
+          <p>موقع متعدد الصفحات مبني بـ HTML و CSS و JavaScript مع الوضع الليلي والتحقق من النماذج.</p>
+          <a href="project-detail.html?id=portfolio" class="text-link">عرض التفاصيل</a>
+        </article>
+
+        <article class="card project-item" data-category="database">
+          <img src="images/project-db.svg" alt="معاينة مشروع قاعدة بيانات المرضى" width="380" height="210">
+          <span class="tag">Database</span>
+          <h3>قاعدة بيانات المرضى (SQL)</h3>
+          <p>تصميم جدول patients وإدخال 10 سجلات واستعلام الأعمدة الأساسية مثل الاسم وتاريخ الميلاد والهاتف.</p>
+          <a href="project-detail.html?id=database" class="text-link">عرض التفاصيل</a>
+        </article>
+
+        <article class="card project-item" data-category="cpp">
+          <img src="images/project-cpp.svg" alt="معاينة مشروع برامج أساسيات C++" width="380" height="210">
+          <span class="tag">C++</span>
+          <h3>برامج أساسيات C++</h3>
+          <p>مجموعة تمارين عملية حول الشروط والحلقات وأولويات العمليات وتتبع المخرجات.</p>
+          <a href="project-detail.html?id=cpp" class="text-link">عرض التفاصيل</a>
+        </article>
+
+        <article class="card project-item" data-category="web">
+          <img src="images/profile-card.svg" alt="معاينة صفحة نموذج تواصل مع تحقق" width="380" height="210">
+          <span class="tag">Web</span>
+          <h3>نموذج تواصل تفاعلي</h3>
+          <p>صفحة تحقق فوري من الحقول المطلوبة وصيغة البريد الإلكتروني مع رسائل خطأ واضحة.</p>
+          <a href="project-detail.html?id=portfolio" class="text-link">عرض التفاصيل</a>
+        </article>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>&copy; 2026 خالد حلمي فتحي محمد - جامعة برج العرب التكنولوجية</p>
+      <div class="footer-links">
+        <a href="index.html">الرئيسية</a>
+        <a href="about.html">عني</a>
+        <a href="projects.html">المشاريع</a>
+        <a href="contact.html">تواصل معي</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

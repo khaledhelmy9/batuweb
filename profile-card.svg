@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="300" viewBox="0 0 420 300">
+  <rect width="420" height="300" rx="16" fill="#1e293b"/>
+  <circle cx="210" cy="110" r="46" fill="#0284c7"/>
+  <text x="210" y="120" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-size="30" font-weight="bold">KH</text>
+  <rect x="85" y="185" width="250" height="16" rx="8" fill="#38bdf8"/>
+  <rect x="125" y="218" width="170" height="12" rx="6" fill="#64748b"/>
+  <text x="210" y="268" text-anchor="middle" fill="#e2e8f0" font-family="Arial, sans-serif" font-size="18">ICT Student | Web Workshop</text>
+</svg>
